@@ -1,7 +1,8 @@
-Hi, I'm Max. I work on perception and world models, coming at it from neuroscience.
+Hi, I'm Max. I work on computational neuroscience,  world models and some robotics/physical AI. 
 
 - Currently: world models for embodied AI at Stanhope AI, London
 - Before: computational neuroscience at Oxford (Costa lab) and TUM (Gjorgjieva lab)
+- Serotonin research at Oxford (Costa lab): currently in review, release coming soon
 - M.Sc. Robotics, Cognition, Intelligence + Informatics at TU Munich
 
 Most of my research code lives in lab repos. What's here is the part I can share:
