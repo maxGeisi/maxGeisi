@@ -1,4 +1,4 @@
-Hi, I'm Max. I work on computational neuroscience,  world models and some robotics/physical AI. 
+Hi, I'm Max. I work on computational neuroscience, world models and perception for physical AI.
 
 - Currently: world models for embodied AI at Stanhope AI, London
 - Before: computational neuroscience at Oxford (Costa lab) and TUM (Gjorgjieva lab)
@@ -6,6 +6,7 @@ Hi, I'm Max. I work on computational neuroscience,  world models and some roboti
 
 Most of my research code lives in lab repos. What's here is the part I can share:
 
+- [surprise-replanning](https://github.com/maxGeisi/surprise-replanning): side project. A Diffusion Policy on PushT with a small world model running next to it; when its prediction error spikes, the robot drops its current plan and replans. [Short video](https://youtu.be/0Y6xSUh-DZ8)
 - Serotonin gating model (Oxford, Costa lab): dual-pathway corticostriatal model of how serotonin gates switches between internal and external control during foraging decisions, replicating Priestley et al. (2025). Currently in review, code and paper to be released soon
 - [video-scene-graph-refinement](https://github.com/maxGeisi/video-scene-graph-refinement): university project at the CAMP chair (TUM). A residual head on a frozen video scene-graph model that lifts recall on rare contact predicates about 4×
 - [dendritic-ei-clustering](https://github.com/maxGeisi/dendritic-ei-clustering): bachelor's thesis, synapse clustering on dendrites in the MICrONS connectome
